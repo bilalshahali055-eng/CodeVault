@@ -60,3 +60,22 @@ Each account has an isolated private library. Code is displayed as escaped text.
 
 ## 7. Scope and limitations
 This is a local academic project. It does not implement team sharing, execution of code, cloud sync, public publishing, password recovery, email verification or production login rate limiting. Before internet deployment, configure HTTPS, a dedicated database account, deployment secrets and additional production security controls. Never store real API keys or other secrets in snippets. The syntax highlighting is intentionally lightweight, not a complete language parser.
+## 👨‍💻 About the Developer
+
+**Name:** Bilal Shah  
+**University:** HITEC University, Taxila  
+**Department:** Software Engineering  
+**Project:** CodeVault – Developer Snippet Manager  
+
+### Connect With Me
+
+- **LinkedIn:** [Bilal Shah](https://linkedin.com/in/bilal-shah-5a9533425/)
+- **GitHub:** [bilalshahali055-eng](https://github.com/bilalshahali055-eng)
+
+### About This Project
+
+CodeVault is a student project developed as part of my Software Engineering learning journey at HITEC University. It is designed to help developers save, organize, search, and manage their code snippets efficiently.
+
+This project helped me improve my practical skills in PHP, MySQL, HTML, CSS, JavaScript, and web application development.
+
+**Thank you for visiting my project!**
